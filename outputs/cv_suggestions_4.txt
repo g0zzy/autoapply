@@ -1,0 +1,5 @@
+1. Create a dedicated 'AI/ML Projects' section highlighting your 2 RAG pipelines: specify which vector databases (Pinecone/Chroma), which LLM APIs you integrated, and quantifiable outcomes (latency improvements, accuracy metrics, or user adoption numbers).
+2. Add a 'Model Evaluation & Metrics' bullet to your ML Engineer role documenting any evaluation work you performed: include specific metrics used (BLEU, ROUGE, custom similarity scores) and how you validated model outputs for enterprise use cases.
+3. Explicitly mention fine-tuning experience in your CV: add a line under your ML Engineer role detailing which models you fine-tuned (e.g., 'Fine-tuned open-source LLMs using QLoRA on domain-specific datasets'), even if brief.
+4. Include a tools/frameworks subsection under your AI/ML skills listing 'LLM Frameworks: FastAPI (production RAG), basic familiarity with LangChain concepts' to signal openness to learning the preferred frameworks.
+5. Quantify your vector database work: change 'vector databases (Pinecone, Chroma)' to 'vector databases (Pinecone: X+ production queries/day, Chroma: Y+ document collections)' to demonstrate production scale experience.

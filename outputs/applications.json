@@ -1,0 +1,312 @@
+{
+  "applications": [
+    {
+      "id": 1,
+      "company": "Stripe",
+      "role": "Senior Backend Engineer",
+      "location": "Remote (US)",
+      "url": "https://stripe.com/jobs/1001",
+      "analysis": {
+        "required_skills": [
+          "Python",
+          "Go",
+          "REST APIs",
+          "gRPC APIs",
+          "PostgreSQL",
+          "Redis",
+          "AWS",
+          "GCP",
+          "distributed systems"
+        ],
+        "preferred_skills": [
+          "Kafka",
+          "Kubernetes",
+          "observability tooling"
+        ],
+        "keywords": [
+          "payments infrastructure",
+          "backend engineering",
+          "production services",
+          "scalability"
+        ],
+        "seniority": "senior"
+      },
+      "match": {
+        "match_score": 67,
+        "strengths": [
+          "python",
+          "rest apis",
+          "grpc apis",
+          "postgresql",
+          "redis",
+          "aws",
+          "kafka",
+          "kubernetes"
+        ],
+        "gaps": [
+          "go",
+          "gcp",
+          "distributed systems",
+          "observability tooling"
+        ]
+      },
+      "application_assets": {
+        "cover_letter": "I am excited to apply for the Senior Backend Engineer position on Stripe's Payments Infrastructure team. With 6 years of software engineering experience and 3 years specifically building payment processing services at a fintech startup, I have deep expertise in the exact domain and tech stack you're seeking. At my previous role, I architected and shipped critical payment services in Python and FastAPI on AWS, handling high-volume transactions with strict reliability requirements—the kind of distributed systems work that directly translates to Stripe's infrastructure challenges.\n\nMy technical foundation aligns closely with your requirements. I have extensive production experience with Python, REST and gRPC APIs, PostgreSQL, and Redis across multiple roles. I've deployed systems on AWS (EC2, S3, Lambda, RDS) and have hands-on experience with Kafka for event streaming, Kubernetes for orchestration, and CI/CD pipelines via GitHub Actions. While my Go experience is currently at a basic level, my strong Python background and rapid learning track record make this a straightforward gap to close—I've successfully picked up TypeScript and multiple frameworks throughout my career.\n\nI'm particularly drawn to Stripe's mission to increase economic opportunity, and I'm confident my experience shipping reliable, scalable payment systems makes me a strong fit for your team. I'd welcome the opportunity to discuss how my background in fintech infrastructure and distributed systems can contribute to Stripe's next generation of payment tools.",
+        "cover_letter_file": "cover_letter_1.txt",
+        "cv_suggestions": [
+          "Quantify payment infrastructure achievements: Add specific metrics such as 'processed $X million in transactions,' 'reduced payment latency by Y%,' or 'achieved 99.99% uptime' to demonstrate scale and reliability impact relevant to Stripe's requirements.",
+          "Create a dedicated 'Distributed Systems & Infrastructure' section highlighting: payment processing architecture, system design decisions, scaling challenges solved, and any experience with high-availability or fault-tolerant systems.",
+          "Expand Go section from 'basic' to 'proficient' or add a specific Go project/contribution: even a small side project or internal tool demonstrates commitment to filling this gap; alternatively, explain Go learning is in progress.",
+          "Add observability and monitoring tools to your DevOps section: mention any experience with logging, metrics, tracing, or alerting tools (e.g., Datadog, New Relic, Prometheus, ELK stack) or note this as a priority learning area.",
+          "Reframe ML/LLM experience as a strength: highlight how building production RAG pipelines required deep understanding of reliability, latency, and API design—skills that transfer directly to payments infrastructure work."
+        ],
+        "cv_suggestions_file": "cv_suggestions_1.txt"
+      }
+    },
+    {
+      "id": 2,
+      "company": "Hugging Face",
+      "role": "Machine Learning Engineer",
+      "location": "Remote (Global)",
+      "url": "https://huggingface.co/jobs/1002",
+      "analysis": {
+        "required_skills": [
+          "Python",
+          "PyTorch",
+          "JAX",
+          "Transformer architectures",
+          "CUDA",
+          "Distributed training"
+        ],
+        "preferred_skills": [
+          "Open-source ML contributions",
+          "ONNX",
+          "TensorRT"
+        ],
+        "keywords": [
+          "Large language models",
+          "Research engineering",
+          "Model serving",
+          "Productionization",
+          "Machine learning",
+          "Deep learning"
+        ],
+        "seniority": "mid"
+      },
+      "match": {
+        "match_score": 23,
+        "strengths": [
+          "python",
+          "pytorch"
+        ],
+        "gaps": [
+          "jax",
+          "transformer architectures",
+          "cuda",
+          "distributed training",
+          "open-source ml contributions",
+          "onnx"
+        ]
+      },
+      "application_assets": {
+        "cover_letter": "I am writing to express my strong interest in the Machine Learning Engineer position at Hugging Face. With 6 years of software engineering experience and 2 years focused on machine learning, I have developed a solid foundation in Python and PyTorch while building production ML systems. My work at an AI startup involved designing and deploying RAG pipelines and fine-tuning large language models using Hugging Face Transformers, which directly aligns with your team's mission to advance open-source ML infrastructure.\n\nWhile my experience with PyTorch is strong, I recognize that distributed training and CUDA optimization are critical gaps I need to address to excel in this role. I have successfully deployed models at scale on AWS infrastructure and understand the complexities of productionizing research, but I lack hands-on experience with multi-GPU training workflows and CUDA kernel optimization. I am genuinely committed to rapidly closing these gaps through focused learning and hands-on projects before starting.\n\nWhat excites me most about joining Hugging Face is the opportunity to work at the intersection of research and engineering—transforming cutting-edge models into robust, accessible tools for the community. I am particularly drawn to your commitment to open-source and would be eager to contribute to the ecosystem. I would welcome the chance to discuss how my current skill set and strong motivation to grow can contribute to your research engineering team.",
+        "cover_letter_file": "cover_letter_2.txt",
+        "cv_suggestions": [
+          "Create a dedicated 'Machine Learning Projects' section highlighting your RAG pipeline implementations, LLM fine-tuning work, and specific model architectures you've deployed. Quantify results (e.g., 'Reduced inference latency by 40% through model optimization')",
+          "Add a 'Technical Depth' or 'Deep Learning' subsection under skills explicitly listing: PyTorch (proficient), Hugging Face Transformers (proficient), and tentatively list emerging skills like 'Distributed Training (learning)' and 'CUDA basics (in progress)' to show awareness of gaps",
+          "Include any open-source contributions, even small ones (GitHub links, pull requests to Hugging Face repos, or HuggingFace model uploads). If none exist, mention this as an active goal in your cover letter and create one before applying",
+          "Expand your AI/ML section to explicitly mention transformer architecture knowledge gained from fine-tuning work—specify which transformer variants you've worked with (BERT, GPT, etc.) and any architectural modifications you've implemented",
+          "Add a 'Current Learning' or 'Professional Development' line mentioning self-study in distributed training frameworks (PyTorch Distributed, Torch DDP) or CUDA programming to demonstrate proactive skill-building aligned with the role requirements"
+        ],
+        "cv_suggestions_file": "cv_suggestions_2.txt"
+      }
+    },
+    {
+      "id": 3,
+      "company": "Linear",
+      "role": "Full Stack Engineer",
+      "location": "San Francisco, CA / Remote",
+      "url": "https://linear.app/jobs/1003",
+      "analysis": {
+        "required_skills": [
+          "React",
+          "TypeScript",
+          "Node.js",
+          "GraphQL",
+          "PostgreSQL",
+          "Full Stack Development",
+          "Product Instincts",
+          "UI Attention to Detail"
+        ],
+        "preferred_skills": [
+          "CRDTs",
+          "WebSockets",
+          "Real-time Sync Systems",
+          "Design Sensibility"
+        ],
+        "keywords": [
+          "project management",
+          "frontend",
+          "backend",
+          "end-to-end feature ownership",
+          "database design"
+        ],
+        "seniority": "mid"
+      },
+      "match": {
+        "match_score": 60,
+        "strengths": [
+          "react",
+          "typescript",
+          "node.js",
+          "graphql",
+          "postgresql",
+          "full stack development",
+          "websockets"
+        ],
+        "gaps": [
+          "product instincts",
+          "ui attention to detail",
+          "crdts",
+          "real-time sync systems",
+          "design sensibility"
+        ]
+      },
+      "application_assets": {
+        "cover_letter": "I'm excited to apply for the Full Stack Engineer role at Linear. With 6 years of software engineering experience and 3+ years shipping production React and Node.js applications, I'm drawn to Linear's mission of building the world's best project management tool. Your focus on seamless, real-time collaboration aligns perfectly with my recent work building RAG pipelines and backend services where every millisecond of responsiveness matters—I understand the engineering discipline required to deliver that kind of product polish.\n\nMy technical foundation maps directly to Linear's stack. I've shipped multiple full-stack features using React, TypeScript, and Node.js, including GraphQL APIs serving complex relational data from PostgreSQL. Most relevant: I've built real-time systems using WebSockets for live updates and worked extensively with state synchronization challenges. At my previous role, I owned features end-to-end across frontend and backend, making tradeoff decisions between UI responsiveness and backend reliability—the exact cross-stack thinking your role requires.\n\nWhat sets me apart is my product-minded approach to engineering. I've worked closely with design and product teams to translate requirements into intuitive interfaces, and I'm comfortable challenging decisions when better UX is possible. I'm particularly interested in Linear's real-time sync challenges; while I haven't worked with CRDTs specifically, I have the fundamentals to contribute meaningfully and learn quickly. I'd welcome the chance to discuss how my full-stack experience and product sensibility can help Linear ship features that delight users.",
+        "cover_letter_file": "cover_letter_3.txt",
+        "cv_suggestions": [
+          "Create a 'Featured Project' section highlighting a full-stack React + Node.js + GraphQL + PostgreSQL project where you owned features end-to-end; explicitly mention impact (performance, user adoption, or shipped timeline)",
+          "Add a new bullet under your ML Engineer role about building real-time WebSocket features or API responsiveness work—even if brief, this closes the real-time systems gap",
+          "Quantify UI/product contributions: add language like 'collaborated with design on 5+ feature specs,' 'reduced load time by X%,' or 'shipped features used by 10k+ daily active users' to demonstrate product instincts and attention to user experience",
+          "Create a 'Key Technologies' or 'Core Skills' subsection under the ML Engineer role specifically listing: React, TypeScript, Node.js, GraphQL, PostgreSQL (even if you used these outside that role, this improves keyword matching and visibility)",
+          "Add a one-line note under your freelance work describing the most complex full-stack project: mention any state management, real-time features, or design collaboration to show seniority and product thinking beyond basic CRUD"
+        ],
+        "cv_suggestions_file": "cv_suggestions_3.txt"
+      }
+    },
+    {
+      "id": 4,
+      "company": "Cohere",
+      "role": "AI/LLM Engineer",
+      "location": "Toronto, Canada / Remote",
+      "url": "https://cohere.com/jobs/1004",
+      "analysis": {
+        "required_skills": [
+          "Python",
+          "vector databases",
+          "LLM APIs",
+          "model evaluation"
+        ],
+        "preferred_skills": [
+          "LangChain",
+          "LlamaIndex",
+          "prompt engineering",
+          "fine-tuning"
+        ],
+        "keywords": [
+          "AI Engineer",
+          "LLM",
+          "RAG pipelines",
+          "retrieval-augmented generation",
+          "Pinecone",
+          "Weaviate",
+          "Chroma",
+          "evaluation frameworks",
+          "enterprise workflows"
+        ],
+        "seniority": "mid"
+      },
+      "match": {
+        "match_score": 60,
+        "strengths": [
+          "python",
+          "vector databases",
+          "llm apis",
+          "prompt engineering"
+        ],
+        "gaps": [
+          "model evaluation",
+          "langchain",
+          "llamaindex",
+          "fine-tuning"
+        ]
+      },
+      "application_assets": {
+        "cover_letter": "I am excited to apply for the AI/LLM Engineer position at Cohere. With 6 years of software engineering experience and 2 years specializing in LLM applications, I have built production RAG pipelines, integrated LLM APIs (OpenAI, Gemini), and worked extensively with vector databases including Pinecone and Chroma. My background combining full-stack development with AI/ML work positions me well to help productionize LLM-powered features across Cohere's platform.\n\nDuring my tenure as an ML Engineer at an AI startup, I designed and deployed RAG systems that retrieval-augmented generation pipelines using FastAPI and vector databases, fine-tuned open-source LLMs for specific use cases, and developed prompt engineering strategies to optimize model outputs for enterprise customers. I am particularly drawn to Cohere's focus on making LLMs accessible for enterprise workflows, and I am eager to contribute to evaluation frameworks and RAG infrastructure that ensure reliable model performance at scale.\n\nWhile I have focused my recent work on model deployment and integration rather than formal evaluation frameworks, I am actively developing expertise in this area and am confident in quickly ramping up on tools like LangChain and LlamaIndex. My experience with AWS Lambda, Docker, and CI/CD pipelines ensures I can move seamlessly from development to production. I would welcome the opportunity to discuss how my RAG pipeline expertise and production-oriented mindset can drive impact at Cohere.",
+        "cover_letter_file": "cover_letter_4.txt",
+        "cv_suggestions": [
+          "Create a dedicated 'AI/ML Projects' section highlighting your 2 RAG pipelines: specify which vector databases (Pinecone/Chroma), which LLM APIs you integrated, and quantifiable outcomes (latency improvements, accuracy metrics, or user adoption numbers).",
+          "Add a 'Model Evaluation & Metrics' bullet to your ML Engineer role documenting any evaluation work you performed: include specific metrics used (BLEU, ROUGE, custom similarity scores) and how you validated model outputs for enterprise use cases.",
+          "Explicitly mention fine-tuning experience in your CV: add a line under your ML Engineer role detailing which models you fine-tuned (e.g., 'Fine-tuned open-source LLMs using QLoRA on domain-specific datasets'), even if brief.",
+          "Include a tools/frameworks subsection under your AI/ML skills listing 'LLM Frameworks: FastAPI (production RAG), basic familiarity with LangChain concepts' to signal openness to learning the preferred frameworks.",
+          "Quantify your vector database work: change 'vector databases (Pinecone, Chroma)' to 'vector databases (Pinecone: X+ production queries/day, Chroma: Y+ document collections)' to demonstrate production scale experience."
+        ],
+        "cv_suggestions_file": "cv_suggestions_4.txt"
+      }
+    },
+    {
+      "id": 5,
+      "company": "Vercel",
+      "role": "Platform Engineer",
+      "location": "Remote (Global)",
+      "url": "https://vercel.com/jobs/1005",
+      "analysis": {
+        "required_skills": [
+          "Linux",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "Pulumi",
+          "Go",
+          "Python",
+          "CDN",
+          "Edge networks"
+        ],
+        "preferred_skills": [
+          "Open-source DevOps tooling contributions",
+          "eBPF",
+          "Networking internals"
+        ],
+        "keywords": [
+          "Platform Engineering",
+          "Edge infrastructure",
+          "Internal tooling",
+          "CI/CD pipelines",
+          "Deployment systems",
+          "Infrastructure as Code"
+        ],
+        "seniority": "mid"
+      },
+      "match": {
+        "match_score": 31,
+        "strengths": [
+          "docker",
+          "kubernetes",
+          "terraform",
+          "python"
+        ],
+        "gaps": [
+          "linux",
+          "pulumi",
+          "go",
+          "cdn",
+          "edge networks",
+          "open-source devops tooling contributions"
+        ]
+      },
+      "application_assets": {
+        "cover_letter": "I am writing to express my strong interest in the Platform Engineer position at Vercel. With 6 years of software engineering experience and a demonstrated track record building scalable infrastructure, I am excited about the opportunity to contribute to Vercel's global edge platform. My background architecting payment processing services on AWS infrastructure and deploying machine learning models at scale has given me deep expertise in Docker, Kubernetes, and CI/CD automation—core foundations for the infrastructure work you're building.\n\nMy technical foundation directly aligns with your core requirements. I have 3+ years of hands-on experience with Docker containerization, Kubernetes orchestration, and Terraform infrastructure-as-code across production AWS environments. I've built and maintained complex CI/CD pipelines using GitHub Actions, optimizing deployment frequency and reliability for both backend services and ML model deployments. I'm proficient in Python and have worked extensively with Linux environments, managing EC2 instances, Lambda functions, and container networking. Additionally, my experience deploying models to edge-adjacent architectures through API gateways has introduced me to latency-sensitive infrastructure concerns that are central to edge network optimization.\n\nWhile my expertise in CDN optimization and edge networks is emerging, I am committed to rapidly deepening this knowledge and making meaningful contributions to Vercel's platform. I'm particularly drawn to your infrastructure challenges because scaling deployment systems and internal tooling directly leverage my proven ability to design systems that prioritize reliability and developer experience. I'd welcome the opportunity to discuss how my infrastructure automation experience and passion for building developer-focused tools can help accelerate Vercel's platform capabilities.",
+        "cover_letter_file": "cover_letter_5.txt",
+        "cv_suggestions": [
+          "Create a dedicated 'Infrastructure & DevOps' section highlighting: 3+ years Kubernetes orchestration in production, Terraform infrastructure-as-code for AWS multi-environment deployments, GitHub Actions CI/CD pipeline design, and Docker containerization at scale. Quantify impact (e.g., 'reduced deployment time by X%' or 'managed infrastructure for Y services).",
+          "Add a 'Linux & System Administration' subsection under technical skills documenting: EC2 instance management, Linux kernel/networking familiarity through container orchestration, shell scripting, and system-level debugging experience. This addresses a major requirement gap.",
+          "Expand the Go skill from 'basic' to 'learning/applied' by adding any Go-related project experience, even small ones (e.g., 'wrote CLI tools in Go,' 'Kubernetes operators,' or 'gRPC services'). If none exist, add a line noting active learning or a planned contribution.",
+          "Add a 'Performance & Scalability' section showcasing infrastructure optimization work—mention AWS Lambda cold start optimization, API gateway caching strategies, or any database/caching architecture decisions (Redis, PostgreSQL) that relate to latency or throughput, bridging toward edge/CDN mindset.",
+          "Include any open-source involvement, even minor contributions—GitHub links to DevOps tool forks, Kubernetes operator contributions, or Terraform module development. If none exist, explicitly note plans to contribute to open-source infrastructure projects."
+        ],
+        "cv_suggestions_file": "cv_suggestions_5.txt"
+      }
+    }
+  ]
+}

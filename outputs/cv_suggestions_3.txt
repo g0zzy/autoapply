@@ -1,0 +1,5 @@
+1. Create a 'Featured Project' section highlighting a full-stack React + Node.js + GraphQL + PostgreSQL project where you owned features end-to-end; explicitly mention impact (performance, user adoption, or shipped timeline)
+2. Add a new bullet under your ML Engineer role about building real-time WebSocket features or API responsiveness work—even if brief, this closes the real-time systems gap
+3. Quantify UI/product contributions: add language like 'collaborated with design on 5+ feature specs,' 'reduced load time by X%,' or 'shipped features used by 10k+ daily active users' to demonstrate product instincts and attention to user experience
+4. Create a 'Key Technologies' or 'Core Skills' subsection under the ML Engineer role specifically listing: React, TypeScript, Node.js, GraphQL, PostgreSQL (even if you used these outside that role, this improves keyword matching and visibility)
+5. Add a one-line note under your freelance work describing the most complex full-stack project: mention any state management, real-time features, or design collaboration to show seniority and product thinking beyond basic CRUD
